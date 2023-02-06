@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/16867891/212775234-5ab67562-ff0b-44b9-9049-0ed9ef6ae61b.png" />
+</p>
+
 Welcome to the vrtactility wiki!
 
 # Contents
